@@ -41,7 +41,9 @@ The baseline is [v0.8.3](https://github.com/somamaley-ux/quantum-entanglement-bo
 
 The integrated project has 20 Lean files and one default Lake target. Its umbrella import and central check file extend the earlier ones. The nine original paper implementation modules and the two top-level Lean files are unchanged. BellRepair and Admission come from `formal`. Mixture and Cut come from `cert`. Cut imports Admission at its integrated module path. The two inline query groups and the two companion check files are consolidated in the central checker. The declarations retain their original namespaces. The three new modules use the existing Bell namespace. No import changes are needed for clients of `MaleyLean`.
 
-## Claims that require independent inputs
+## How the paper and code divide the argument
+
+Section 5 and Appendix L.2 prove invariance of the **complete receiver transcript** under a local trace-preserving operation on the other wing. The paper specifies the fixed preparation, isolated receiver and absence of communication, cross-wing interaction or remote-conditioned filtering. The [finite classical proof in Lean](docs/manuscript-concordance.md#complete-local-processing) covers the corresponding record model. Its scope limits what the code checks. The laboratory conditions themselves require experimental evidence.
 
 - [The preparation results](docs/preparation.md) assume the specified coherent local source, signed axes, optical alternatives and measurement effects. The finite proof does not identify a laboratory instrument. It neither estimates the actual Delft fidelity nor verifies the acquisition or timing of any trial.
 - The original `vectorBorn_flagship_spine` establishes finite arithmetic. The aggregate envelope compares CHSH values. `Mixture.no_exact_fit` separately quantifies over a single list with natural masses for all contexts. The transition to arbitrary real mixtures uses the manuscript's convexity argument.
