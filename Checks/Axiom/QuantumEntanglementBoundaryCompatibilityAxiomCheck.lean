@@ -96,3 +96,105 @@ open MaleyLean
 #print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.VectorBornNoSignalingEndpoint
 #print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_flagship_spine
 #print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.reasonableDeepestFiniteEntanglement_spine
+
+-- BellRepair
+#print axioms BellRepair.Practice.prefix_preserves
+#print axioms BellRepair.Practice.stepOnClasses
+#print axioms BellRepair.Practice.stepOnClasses_spec
+#print axioms BellRepair.Practice.forgetTests_onto
+#print axioms BellRepair.Practice.forgetTests_injective_iff
+#print axioms BellRepair.partial_descends_iff
+#print axioms BellRepair.exact_reach_iff_edge_replay
+#print axioms BellRepair.every_mandatory_use_survives
+#print axioms BellRepair.TwoState.finite_gap
+#print axioms BellRepair.complete_named_local_step
+#print axioms BellRepair.LocalProtocol.factor_pos
+#print axioms BellRepair.LocalProtocol.preserves_named_remote_record
+#print axioms BellRepair.LocalProtocol.normalized_score_eq
+#print axioms BellRepair.conditioning_changes_remote_subensemble
+#print axioms BellRepair.FreshProbe.new_test_strictly_refines
+#print axioms BellRepair.Dictionary.successful_word_has_reference_path
+#print axioms BellRepair.Dictionary.verified_dictionary_exact
+#print axioms BellRepair.Dictionary.verified_shortcut
+#print axioms BellRepair.Dictionary.no_reverse_word
+
+-- Admission
+#print axioms Admission.step_projects
+#print axioms Admission.words_project
+#print axioms Admission.slot_identified
+#print axioms Admission.core_identified
+#print axioms Admission.metric_erasure_exact
+#print axioms Admission.rows_separate
+#print axioms Admission.pairBit_symm
+#print axioms Admission.exact_simultaneous_messages
+#print axioms Admission.not_one_rectangle
+#print axioms Admission.two_routes_execute
+#print axioms Admission.crossed_routes_separate
+
+-- Mixture
+#print axioms Mixture.nonnegative
+#print axioms Mixture.normalized
+#print axioms Mixture.score_cons
+#print axioms Mixture.signed_bounds
+#print axioms Mixture.distance_lower
+#print axioms Mixture.no_exact_fit
+#print axioms Mixture.attained
+
+-- Cut
+#print axioms Cut.realizes
+#print axioms Cut.reads_now
+#print axioms Cut.substitute
+#print axioms Cut.step_preserves
+#print axioms Cut.words_preserved
+#print axioms Cut.exact
+#print axioms Cut.native_clock
+#print axioms Cut.pending_separator
+#print axioms Cut.completed_control
+
+-- Preparation
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.local_emission
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.bin_to_spin
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.accepted_rows
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.accepted_flip
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.optical_effect
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.spin_branches
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.common_mode
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.pattern_and_total_weights
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.normalized_spin
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.normalized_singlet
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.orthogonal_marker
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.pauli_cells
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.local_marginals
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.marker_control
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.basis_rates
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.plus_probe
+
+-- HeraldEffect
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.source_permutation
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.transpose
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.trace_identity
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.diagonal
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.nulls_iff
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.effect_form
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.spin_form
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.normalized
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.four_probes
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.unconditional
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.same_effect
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.ideal_calibration
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.splitter_contract
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate_rival
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.calibrated_density
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate_models_complete
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.complex_control
+
+-- HeraldBell
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.lengths
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.linear
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.exact_cells
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.conditioned_cells
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.raw_weight
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.raw_chsh
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.no_local_list
+#print axioms MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.splitter_chsh

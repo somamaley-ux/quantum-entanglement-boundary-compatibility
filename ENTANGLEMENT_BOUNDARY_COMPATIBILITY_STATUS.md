@@ -1,165 +1,60 @@
-# Entanglement Boundary Compatibility Status
+# Formal scope and edition
 
-This repo packages a bounded Lean audit surface for:
+**What Explains “Spooky Action at a Distance”?**<br>
+*Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility*<br>
+Amos Jay Maley · 13 December 2026 · 136 pages
 
-`Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility`
+The reference edition contains Proposition 1.1 and Theorem 1.2 on pp. 4–7. Its reference PDF inside the source package has SHA-256 `d431421edfe3be9d9eb3316545c527f2b1d836a5496c270cd16c4a8853d42085`. The [concordance](docs/manuscript-concordance.md) uses its printed pagination. This edition is separate from the repository.
 
-The manuscript is treated as the Bell-witness sister paper to the July 10
-measurement-record determinacy snapshot.
+## What the proofs establish
 
-## Current Manuscript Snapshot
+| Question | Direct result | Inputs and limits |
+|---|---|---|
+| What prepares the singlet? | [`Preparation`](docs/preparation.md#proposition-11-and-the-emitter-record) computes the opposite spin amplitudes and the total herald probability 1/4. | Equal coherent local amplitudes, matched phases, balanced splitter signs and resolved output patterns. An orthogonal emitter record keeps the Z statistics and changes the X statistics. |
+| Which optical readings fix it? | [`HeraldEffect`](docs/preparation.md#theorem-12-on-a-finite-amplitude-representation) proves the transpose identity. Three nulls and positive trace force the normalized singlet. A fourth reading fixes the absolute effect. | One device throughout, finite lists of Gaussian integers at common scale, optical output discarded. An explicit complete alternative halves the rate. |
+| Can one list of local answers fit all settings? | [`HeraldBell`](docs/preparation.md#signed-settings-and-the-bell-score) derives the 16 cells, CHSH 5/2 and exact exclusion. [`Mixture`](docs/manuscript-concordance.md#one-source-for-all-four-contexts) gives the sharp error bound. | The fixed axes and local measurement effects. A common list of deterministic assignments with nonnegative integer weights and positive total mass. |
+| Which laws stay invariant? | [Checks 72–73](docs/manuscript-concordance.md#marginal-identities-and-the-geometry-interface) prove both marginal invariances. [Checks 101–105](docs/manuscript-concordance.md#complete-local-processing) distinguish complete local processing from conditioning. | Fixed herald selection for the sign table. The separate classical protocol retains every local branch and the named remote record, with a common positive total at each step. |
+| What can an untimed receiver recover? | [`Admission`](docs/manuscript-concordance.md#the-joint-receipt) characterizes the protected replies. [`Cut`](docs/manuscript-concordance.md#the-delayed-joint-test) identifies the additional function needed for future two-route tests. | The issued keys, command system and allowed continuations are inputs. Identifying actual detector tokens requires independent registration. |
 
-The staged paper bundle is the supplied v0.19.0 hardened package for:
+## Dependencies under Lean 4.28.0
 
-`Bell-Nonlocal Quantum Entanglement as Boundary-Level Compatibility: A Kernel-Role Determinacy Theorem for Bell-Witness Fixation, No-Signaling, and Tensor-Level Compatibility`
+The [build and audit instructions](README.md#build-and-audit) apply to both the checkout and the Lean-only release archive. Each named item occurs once in the [audit](Checks/Axiom/QuantumEntanglementBoundaryCompatibilityAxiomCheck.lean). Columns count mutually exclusive dependency sets. The last column is the sum across each row. The [expected output](Checks/Axiom/expected-axioms.txt) records each exact report with two-item lists on one line.
 
-It is a manuscript-level correctness-closure snapshot. It preserves the strong
-Bell-witness endpoint while making four bounded corrections: typed act support
-is separated from support-value equality; compatibility continuation is
-restricted to the active relation; target preservation is separated from
-governance-inert skin; and metric-authority exclusion is completed through
-semantic effect exhaustion and second-invariant closure.
+| Checks | Module group | None | `propext` only | `Quot.sound` only | Both | Total |
+|---|---|---:|---:|---:|---:|---:|
+| 1–91 | Original Bell core | 42 | 49 | 0 | 0 | 91 |
+| 92–110 | BellRepair | 5 | 5 | 1 | 8 | 19 |
+| 111–121 | Admission | 0 | 11 | 0 | 0 | 11 |
+| 122–128 | Mixture | 0 | 2 | 0 | 5 | 7 |
+| 129–137 | Cut | 0 | 9 | 0 | 0 | 9 |
+| **1–137** | **Paper, Appendix F** | **47** | **76** | **1** | **13** | **137** |
+| 138–153 | Preparation | 4 | 12 | 0 | 0 | 16 |
+| 154–171 | HeraldEffect | 0 | 3 | 0 | 15 | 18 |
+| 172–179 | HeraldBell | 1 | 2 | 0 | 5 | 8 |
+| **1–179** | **Repository** | **52** | **93** | **1** | **33** | **179** |
 
-No new Lean theorem is claimed by the v0.19.0 manuscript package.
+The Appendix F register contains 133 theorems and four definitions. Checks 87–89 are proof-valued. Check 93, `BellRepair.Practice.stepOnClasses`, defines an operation on transcript classes. The repository adds 42 named theorems. Dependency lists contain only the two indicated standard Lean principles where used. No new axioms or compiled decision shortcuts are required. The audit compares the named reports and scans the source. It does not enumerate every helper in the environment.
 
-## Lean Surface
+## How the projects fit together
 
-The main module is:
+The baseline is [v0.8.3](https://github.com/somamaley-ux/quantum-entanglement-boundary-compatibility/commit/b7eab250131f07320059b413b70294345c436b69). Before integration the 13 Lean sources and four ancillary files in `formal-july` agreed byte for byte with the corresponding files at this commit and the archived v0.8.0 blob list. The paper's 19 Lean files consist of those 13, four in `formal` and two in `cert`. Two of the four files under `formal` contain queries. The package builds temporary projects and runs five check groups.
 
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility.lean`
+The integrated project has 20 Lean files and one default Lake target. Its umbrella import and central check file extend the earlier ones. The nine original paper implementation modules and the two top-level Lean files are unchanged. BellRepair and Admission come from `formal`. Mixture and Cut come from `cert`. Cut imports Admission at its integrated module path. The two inline query groups and the two companion check files are consolidated in the central checker. The declarations retain their original namespaces. The three new modules use the existing Bell namespace. No import changes are needed for clients of `MaleyLean`.
 
-It records the paper-facing route:
+## Claims that require independent inputs
 
-- physical Bell correlation occurrence is not by itself Bell-witness determinacy;
-- non-degenerate Bell-witness use lives on a fixed Bell scope;
-- the local target forces boundary-trace fixation, a joint standing class,
-  tensor compatibility, AMetric co-standing, and local realization faces;
-- the no-signaling endpoint excludes same-domain signal, metric transport,
-  marginal modulation, distant repair, hidden local authorizer,
-  delayed-calibration repair, and extra-discriminator typings;
-- lack of boundary-level compatibility is fail-closed for the same target.
+- [The preparation results](docs/preparation.md) assume the specified coherent local source, signed axes, optical alternatives and measurement effects. The finite proof does not identify a laboratory instrument. It neither estimates the actual Delft fidelity nor verifies the acquisition or timing of any trial.
+- The original `vectorBorn_flagship_spine` establishes finite arithmetic. The aggregate envelope compares CHSH values. `Mixture.no_exact_fit` separately quantifies over a single list with natural masses for all contexts. The transition to arbitrary real mixtures uses the manuscript's convexity argument.
+- The endpoint in `reasonableDeepestFiniteEntanglement_spine` is conditional on the supplied bridges. `VectorBornDynamicsReadyFromBridge` returns `FiniteOperationalDynamicsReady M`. It does not prove the extra `M.table = concreteCHSHTable` field of `VectorBornDynamicsReady`. In `VectorBornNoSignalingEndpoint`, `VectorBornOperationalBridge` supplies the operational premises and `OperationalDynamicsBridge` supplies the implications to all seven endpoint fields. A physical application must justify these inputs and any identification of the model table.
+- Full causal interpretations, the general quantum and operator results, complete physical signal tests, the Delft trial replay, extraction of markers from the published Geneva figure, and finite enumerations external to Lean retain the scopes given in the paper. See the [concordance](docs/manuscript-concordance.md) for the actual receiving and continuation theorems.
 
-## Operational Dynamics Layer
+## Historical paper
 
-The dynamics bridge module is:
+The July [v0.8.3 release](https://github.com/somamaley-ux/quantum-entanglement-boundary-compatibility/releases/tag/v0.8.3) includes the v0.19.0 manuscript. All 19 files in the original release ZIP match the [archived directory](https://github.com/somamaley-ux/quantum-entanglement-boundary-compatibility/tree/v0.8.3/paper/quantum_entanglement_boundary_compatibility) byte for byte. The historical checksum list has one discrepancy among 18 entries.
 
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/OperationalDynamics.lean`
+| July `main.pdf` (67 pages) | SHA-256 |
+|---|---|
+| PDF in both the tag and release ZIP | `d000fa50be21609ff7874476fa3cdee0cf7fd80fa7016be1d1e56ca24c5a2386` |
+| Digest printed in the July checksum list | `1464d4903ce951cd98b51615192b645e3a31c71aae6a5b5ddda51bfaffb06ff6` |
 
-It adds a finite Bell operational model with a Bell table, tensor preparation,
-local measurement families, Born-style joint distribution, normalized joint
-weights, stable no-signaling marginals, Bell-witness violation, stable
-setting/outcome channels, and local realization of a joint profile.
-
-The bridge theorem proves that a ready operational model instantiates the
-existing boundary-level compatibility and no-signaling endpoint surface.
-
-## Concrete Finite Derivation
-
-The concrete derivation module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/ConcreteCHSHDerivation.lean`
-
-It defines an explicit rational CHSH-style finite Bell table and proves:
-
-- every setting pair has normalized joint weight;
-- Alice and Bob marginals are uniform and no-signaling;
-- the CHSH numerator is `80` over denominator `32`;
-- the classical-bound numerator is `64`, leaving exact gap `16`.
-
-## Bell-Local Envelope
-
-The deterministic Bell-local envelope module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/BellLocalBound.lean`
-
-It enumerates deterministic local assignments and proves every such assignment
-has scaled CHSH numerator `64` or `-64`. The concrete finite table therefore
-exceeds the positive deterministic Bell-local envelope by exact scaled gap
-`16`.
-
-## Singlet/Born Derivation
-
-The finite singlet/Born derivation module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/SingletBornDerivation.lean`
-
-It defines a finite Bell-scope singlet correlation profile with scaled
-correlation numerators `+20` and `-20`, applies the two-outcome Born cell rule,
-and proves the resulting weights match the concrete CHSH table exactly.
-
-## Finite Geometry Profile
-
-The finite geometry profile module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/FiniteGeometryProfile.lean`
-
-It adds Alice/Bob measurement-axis labels and a scaled axis inner-product
-profile. The singlet correlation is represented as the negative axis profile,
-and the induced axis/Born weights are proved identical to the finite
-singlet/Born table and the concrete CHSH table.
-
-## Finite Vector Geometry
-
-The finite vector geometry module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/FiniteVectorGeometry.lean`
-
-It replaces bare axis labels with concrete integer 2D vectors, proves
-Alice-axis squared norm `1` and Bob-axis squared norm `50`, proves the scaled
-vector dot products match the finite axis profile, and derives the same
-axis/Born and concrete CHSH weights.
-
-## Derived Dynamics Spine
-
-The released derived-dynamics module is:
-
-`MaleyLean/Papers/QuantumEntanglementBoundaryCompatibility/DerivedDynamics.lean`
-
-It adds a reusable integer CHSH functional over finite Bell tables, proves the
-vector/Born table has CHSH numerator `80`, proves no-signaling from the
-structural same/opposite Born symmetry rather than only from table
-enumeration, builds deterministic local response tables from the 16 Alice/Bob
-outcome assignments, classifies their CHSH extremes, enumerates the normalized
-finite convex Bell-local envelope at denominator `32`, proves the vector/Born
-numerator is outside that envelope and outside denominator-32 local
-hidden-variable models, adds a general-denominator local-envelope interface,
-factors the concrete vectors through a finite vector-geometry interface, and
-supplies vector/Born bridge definitions back into the boundary-level
-compatibility and no-signaling endpoint surface.
-
-The endpoint theorem is:
-
-`reasonableDeepestFiniteEntanglement_spine`
-
-This is the satisfaction marker for the finite Bell-side flagship spine:
-same/opposite two-outcome symmetry, concrete vector geometry, vector/Born CHSH
-value `80`, deterministic-response local envelope, denominator-32
-hidden-variable exclusion, general local-envelope interface, and the
-boundary/no-signaling bridge.
-
-Current audit posture: `lake build MaleyLean` and the paper audit script pass,
-and the Lean source scan finds no `sorry`, `admit`, or `unsafe`. The deepest
-derived finite spine reports the standard Lean `propext` dependency in
-equality/extensionality steps.
-
-## Paper Bundle
-
-The hardened manuscript source and QA notes are staged at:
-
-`paper/quantum_entanglement_boundary_compatibility/`
-
-The staged `main.pdf` is the exact supplied July 10 target PDF from:
-
-`G:\AASC corpus may 7\Core spine\ZZZNew Work\ZSubmission versions\Target\New Entanglement\Bell_Nonlocal_Quantum_Entanglement_as_Boundary_Level_Compatibility.pdf`
-
-## Claim Boundary
-
-This is a manuscript-faithful finite Bell-side mechanization over declared
-structures and hypotheses, now including finite vector/Born dynamics,
-deterministic local response tables, a finite convex
-Bell-local/hidden-variable envelope exclusion, and a general
-finite-denominator envelope interface. It refines the public AASC
-kernel/admissibility story at the Bell-witness endpoint; it does not claim a
-first-principles derivation of Hilbert-space quantum mechanics, the continuum
-Born rule, experimental Bell violation, or a complete constructive physical
-mechanism for entanglement.
+The historical files remain unchanged. The Lean build and dependency checks read neither the paper nor its checksums.

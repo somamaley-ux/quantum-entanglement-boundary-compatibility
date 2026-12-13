@@ -1,4 +1,36 @@
-# Release Notes
+# Release notes
+
+## v0.9.0 - From coherent preparation to CHSH = 5/2
+
+Lean derives the two accepted spin branches from independent coherent spin–time-bin preparations and a calibrated beam splitter. Each port order has probability 1/8. Together they herald the singlet with probability **1/4**. At four fixed setting pairs the local effects give all 16 probabilities, both uniform marginals and a signed score of **80/32**.
+
+- **Which optical tests matter?** For finite complex rows with integer components after common rescaling, three zero probabilities and positive trace fix the normalized state. A device accepting one port order passes those tests at half the rate. A fourth probability fixes the full success effect. See `HeraldEffect.nulls_iff`, `calibrated_density`, `rate_rival` and `four_probes`.
+- **Why test interference?** An orthogonal emitter record preserves the optical basis rates and perfect Z opposition. It changes the probability of equal X signs from zero to 1/2. A coherent optical probe detects the difference without reading either spin. See `Preparation.marker_control` and `plus_probe`.
+- **Which local models fail?** `HeraldBell.no_local_list` rules out one common finite list of deterministic local answers with nonnegative integer weights and positive total mass. `Mixture.distance_lower` and `Mixture.attained` give the sharp integer discrepancy bound. The minimum mean total variation distance across the four setting pairs is 1/16.
+- **What stays local?** The sign distribution on each wing is independent of the remote setting. `BellRepair.LocalProtocol.normalized_score_eq` preserves the distribution of a specified remote classical record at positive initial mass when local processing retains all branches, leaves the remote history untouched and scales every input mass by the same positive factor. The broader `VectorBornNoSignalingEndpoint` still requires two operational bridges.
+
+### Reproduce the audit
+
+Use the pinned Lean 4.28.0 toolchain and run these commands from the project root.
+
+```sh
+lake build
+lake env lean Main.lean
+lake env lean Checks/Axiom/QuantumEntanglementBoundaryCompatibilityAxiomCheck.lean
+pwsh -NoProfile -File scripts/check-entanglement-boundary-compatibility-audit.ps1
+```
+
+The original 91 checks and 46 further companion checks reproduce Appendix F. The three optical modules add 42 theorems. Across **179 unique declarations**, 52 report no axioms, 93 only `propext`, one only `Quot.sound` and 33 both. The existing module imports and public declarations remain available.
+
+### Formal target
+
+Amos Jay Maley, *What Explains “Spooky Action at a Distance”?* (13 December 2026, 136 pages), Proposition 1.1, Theorem 1.2, §§2 and 10.2, and Appendix F. The finite calculation assumes the local sources, optical conventions and measurement effects. The general analytic results, optimal adaptive probe counts, stability bounds and experimental validation lie outside these proofs. The December manuscript is separate. The July paper in the repository remains historical.
+
+[Optical proofs](docs/preparation.md) · [Concordance](docs/manuscript-concordance.md) · [Audit and scope](ENTANGLEMENT_BOUNDARY_COMPATIBILITY_STATUS.md) · [Build instructions](README.md#build-and-audit)
+
+---
+
+The entries below describe their respective releases. Manuscript titles, build environments and references to the current Lean version are historical.
 
 ## v0.8.3 - Bell-nonlocal v0.19.0 manuscript snapshot
 

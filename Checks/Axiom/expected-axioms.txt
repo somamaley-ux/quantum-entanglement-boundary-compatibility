@@ -1,0 +1,179 @@
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperPhysicalBellOccurrenceNeedsWitnessRoleStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNDBellWitnessForcesFixedScopeStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperBoundaryLevelCompatibilityStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperBellWitnessTraceFixationStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperJointStandingClassStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperTensorCompatibilityStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperAMetricCoStandingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperLocalRealizationFacesStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoSignalingEndpointStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoSameDomainSignalTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoMetricTransportTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoMarginalModulationTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoDistantRepairTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoHiddenLocalAuthorizerTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoDelayedCalibrationRepairTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoExtraDiscriminatorTypingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperFailClosedWithoutBoundaryCompatibilityStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperBellWitnessBoundaryCompatibilityAndNoSignalingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperQuantumDeterminacyPairBellSideStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Surface.SummaryStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Surface.PairedQuantumDeterminacySummaryStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperFiniteOperationalDynamicsProducesBellOccurrenceStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperFiniteOperationalDynamicsProducesNDBellWitnessStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperBornProfileForcesTensorCompatibilityStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperNoSignalingMarginalsForbidMarginalModulationStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperTensorPreparationGivesJointStandingStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperOperationalDynamicsBoundaryCompatibilityStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperOperationalDynamicsNoSignalingEndpointStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperOperationalDynamicsInstantiatesBellWitnessSurfaceStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.PaperOperationalDynamicsKernelCertificateStatement' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_normalized32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_alice_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_bob_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_value32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_exceeds_classical_bound_by_gap32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_derived_facts' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicCHSHRaw_is_plus_or_minus_two' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicBellLocalBound32' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteCHSH_exceeds_bell_local_envelope' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBornWeight_matches_concreteCHSHWeight32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBorn_table_normalized32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBorn_alice_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBorn_bob_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBorn_derives_concreteCHSH_table' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.singletBorn_derives_bell_local_gap' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.finite_axis_singlet_correlation_matches_profile' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.axisBornWeight_matches_singletBornWeight32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.axisBornWeight_matches_concreteCHSHWeight32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.axisBorn_table_normalized32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.axisBorn_alice_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.axisBorn_bob_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.finiteAxisGeometry_derives_singletBorn_profile' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.aliceAxisVector_normSq' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.bobAxisVector_normSq' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.finiteVector_scaledInnerProduct_matches_axisProfile' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.finiteVector_singletCorrelation_matches_axisCorrelation' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBornWeight_matches_axisBornWeight32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBornWeight_matches_concreteCHSHWeight32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_table_normalized32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_alice_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_bob_no_signaling32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.finiteVectorGeometry_derives_axisBorn_profile' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteTableCHSH_value32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorTableCHSH_value32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.structuralBorn_two_outcome_normalized32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.structuralBorn_alice_uniform_marginal32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.structuralBorn_bob_uniform_marginal32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.sameOpposite_alice_marginal' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.sameOpposite_bob_marginal' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.sameOpposite_two_outcome_normalized' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.structuralBorn_is_sameOpposite32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_no_signaling_from_structural_symmetry32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_bob_no_signaling_from_structural_symmetry32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.interfaceSingletCorrelation_matches_axes32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.concreteInterfaceBornWeight_matches_vectorBorn32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicLocalTableCHSH_matches_assignment32' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicAssignmentIndex_raw_classified' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicAssignmentIndex_table_extreme32' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.deterministicAssignmentIndex_table_in_convex_envelope32' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.localHiddenVariableCHSH_in_convex_envelope32' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.generalLocalHiddenVariableCHSH_in_general_envelope' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.denominator32Mass_general_value_matches' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.denominator32Envelope_embeds_general' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.convexLocalEnvelope_excludes_concreteCHSH80' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorCHSH_exceeds_convex_local_envelope32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_not_denominator32_local_hidden_variable32' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.VectorBornDynamicsReadyFromBridge' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.VectorBornBoundaryCompatibility' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.VectorBornNoSignalingEndpoint' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.vectorBorn_flagship_spine' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.reasonableDeepestFiniteEntanglement_spine' depends on axioms: [propext]
+'BellRepair.Practice.prefix_preserves' depends on axioms: [propext, Quot.sound]
+'BellRepair.Practice.stepOnClasses' depends on axioms: [propext, Quot.sound]
+'BellRepair.Practice.stepOnClasses_spec' depends on axioms: [propext, Quot.sound]
+'BellRepair.Practice.forgetTests_onto' depends on axioms: [Quot.sound]
+'BellRepair.Practice.forgetTests_injective_iff' depends on axioms: [propext, Quot.sound]
+'BellRepair.partial_descends_iff' depends on axioms: [propext, Quot.sound]
+'BellRepair.exact_reach_iff_edge_replay' does not depend on any axioms
+'BellRepair.every_mandatory_use_survives' does not depend on any axioms
+'BellRepair.TwoState.finite_gap' does not depend on any axioms
+'BellRepair.complete_named_local_step' depends on axioms: [propext, Quot.sound]
+'BellRepair.LocalProtocol.factor_pos' depends on axioms: [propext]
+'BellRepair.LocalProtocol.preserves_named_remote_record' depends on axioms: [propext, Quot.sound]
+'BellRepair.LocalProtocol.normalized_score_eq' depends on axioms: [propext, Quot.sound]
+'BellRepair.conditioning_changes_remote_subensemble' does not depend on any axioms
+'BellRepair.FreshProbe.new_test_strictly_refines' does not depend on any axioms
+'BellRepair.Dictionary.successful_word_has_reference_path' depends on axioms: [propext]
+'BellRepair.Dictionary.verified_dictionary_exact' depends on axioms: [propext]
+'BellRepair.Dictionary.verified_shortcut' depends on axioms: [propext]
+'BellRepair.Dictionary.no_reverse_word' depends on axioms: [propext]
+'Admission.step_projects' depends on axioms: [propext]
+'Admission.words_project' depends on axioms: [propext]
+'Admission.slot_identified' depends on axioms: [propext]
+'Admission.core_identified' depends on axioms: [propext]
+'Admission.metric_erasure_exact' depends on axioms: [propext]
+'Admission.rows_separate' depends on axioms: [propext]
+'Admission.pairBit_symm' depends on axioms: [propext]
+'Admission.exact_simultaneous_messages' depends on axioms: [propext]
+'Admission.not_one_rectangle' depends on axioms: [propext]
+'Admission.two_routes_execute' depends on axioms: [propext]
+'Admission.crossed_routes_separate' depends on axioms: [propext]
+'Mixture.nonnegative' depends on axioms: [propext]
+'Mixture.normalized' depends on axioms: [propext, Quot.sound]
+'Mixture.score_cons' depends on axioms: [propext, Quot.sound]
+'Mixture.signed_bounds' depends on axioms: [propext, Quot.sound]
+'Mixture.distance_lower' depends on axioms: [propext, Quot.sound]
+'Mixture.no_exact_fit' depends on axioms: [propext, Quot.sound]
+'Mixture.attained' depends on axioms: [propext]
+'Cut.realizes' depends on axioms: [propext]
+'Cut.reads_now' depends on axioms: [propext]
+'Cut.substitute' depends on axioms: [propext]
+'Cut.step_preserves' depends on axioms: [propext]
+'Cut.words_preserved' depends on axioms: [propext]
+'Cut.exact' depends on axioms: [propext]
+'Cut.native_clock' depends on axioms: [propext]
+'Cut.pending_separator' depends on axioms: [propext]
+'Cut.completed_control' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.local_emission' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.bin_to_spin' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.accepted_rows' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.accepted_flip' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.optical_effect' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.spin_branches' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.common_mode' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.pattern_and_total_weights' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.normalized_spin' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.normalized_singlet' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.orthogonal_marker' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.pauli_cells' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.local_marginals' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.marker_control' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.basis_rates' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.Preparation.plus_probe' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.source_permutation' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.transpose' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.trace_identity' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.diagonal' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.nulls_iff' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.effect_form' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.spin_form' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.normalized' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.four_probes' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.unconditional' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.same_effect' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.ideal_calibration' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.splitter_contract' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate_rival' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.calibrated_density' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.rate_models_complete' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldEffect.complex_control' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.lengths' does not depend on any axioms
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.linear' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.exact_cells' depends on axioms: [propext]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.conditioned_cells' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.raw_weight' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.raw_chsh' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.no_local_list' depends on axioms: [propext, Quot.sound]
+'MaleyLean.Papers.QuantumEntanglementBoundaryCompatibility.HeraldBell.splitter_chsh' depends on axioms: [propext, Quot.sound]
